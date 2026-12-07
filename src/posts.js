@@ -1,5 +1,6 @@
 const articleModules = import.meta.glob("./content/*.mdx", { eager: true });
 const featuredOrder = [
+  "aleks-dubowski-addiction-recovery-self-taught-developer",
   "steven-cesare-building-for-freedom",
   "ryan-sales-to-zenith",
   "brian-ceo-to-saas",
